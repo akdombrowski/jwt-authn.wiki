@@ -25,7 +25,7 @@ Now with command line support!
 - [jwt-authn](#jwt-authn)
   - [Index](#index)
   - [⬆Usage](#usage)
-    - [⬆Installation:](#installation)
+    - [⬆Installation](#installation)
     - [⬆Accepted Form of JWTs](#accepted-form-of-jwts)
     - [⬆ Decoding a JWT](#-decoding-a-jwt)
       - [⬆ **jwtDecode(jwt)**](#-jwtdecodejwt)
@@ -54,7 +54,7 @@ Now with command line support!
 ## [⬆Usage](#index)
 
 ---
-### [⬆Installation:](#index)
+### [⬆Installation](#index)
 
 Use the package manager [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/) to install jwt-authn.
 
